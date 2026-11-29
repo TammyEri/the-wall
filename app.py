@@ -190,9 +190,9 @@ def initialize():
                   flush=True)
             time.sleep(2)
 
-    raise RuntimeError("Database could not be initialized")
+    raise RuntimeError("Database could not be initialized") 
 
+initialize()
 
 if __name__ == "__main__":
-    initialize()
-    app.run(host="0.0.0.0", port=8080)
+   app.run(host="0.0.0.0", port=8080)
