@@ -12,3 +12,7 @@ venv/
 # Lokala inställningar
 .vscode/
 .DS_Store
+
+# Kubernetes secrets och lokala credentials
+secrets/
+*.secret.yaml

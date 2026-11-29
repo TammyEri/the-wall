@@ -25,18 +25,24 @@ HTML = """
     <title>The Wall | OKD Lab</title>
     <style>
         body {
-            background: #0d1117;
+            background: #21152E;
             color: #c9d1d9;
             font-family: monospace;
             max-width: 800px;
             margin: 50px auto;
             padding: 20px;
         }
-        h1 { color: #58a6ff; font-size: 3rem; }
-        .subtitle { color: #8b949e; }
+        h1 { color: #DCC4FF; font-size: 3rem; }
+        .subtitle { color: #BFAAD0; }
+        .version {
+    color: #BFA0E8;
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    text-align: center;
+}
         .box {
-            background: #161b22;
-            border: 1px solid #30363d;
+            background: #342344;
+            border: 1px solid #765493;
             border-radius: 8px;
             padding: 20px;
             margin: 20px 0;
@@ -44,17 +50,17 @@ HTML = """
         input, textarea {
             box-sizing: border-box;
             width: 100%;
-            background: #0d1117;
+            background: #21152E;
             color: white;
-            border: 1px solid #30363d;
+            border: 1px solid #765493;
             border-radius: 5px;
             padding: 12px;
             margin-bottom: 12px;
             font: inherit;
         }
         button {
-            background: #238636;
-            color: white;
+            background: #A879D8;
+            color: #21152E;
             border: 0;
             border-radius: 5px;
             padding: 12px 24px;
@@ -66,15 +72,16 @@ HTML = """
             overflow-wrap: anywhere;
         }
         .message:last-child { border-bottom: none; }
-        .author { color: #58a6ff; font-weight: bold; }
-        .date { color: #8b949e; font-size: 0.8rem; }
+        .author { color: #DCC4FF; font-weight: bold; }
+        .date { color: #BFAAD0; font-size: 0.8rem; }
         .pod { color: #3fb950; }
         .error { color: #f85149; }
     </style>
 </head>
 <body>
-    <h1>THE WALL_</h1>
+    <h1>THE WALL 🎀</h1>
     <p class="subtitle">A distributed message board powered by OKD</p>
+    <p class="version">VERSION 2 · PURPLE EDITION 💜</p>
 
     <div class="box">
         <strong>System information</strong>
